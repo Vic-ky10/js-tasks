@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function processNumbers(numbers) {
+    let sum = 0;
+
+    for (let i = 0; i < numbers.length; i++) {
+        if (numbers[i] % 2 === 0) {
+            console.log(numbers[i] + " is even");
+        } else {
+            console.log(numbers[i] + " is odd");
+        }
+        sum += numbers[i];
+    }
+
+    let average = sum / numbers.length;
+
+    return {
+        total: sum,
+        avg: average,
+        count: numbers.length
+    };
+}
+
+let data = [10, 15, 20, 25, 30];
+let result = processNumbers(data);
+
+console.log("Total:", result.total);
+console.log("Average:", result.avg);
+console.log("Count:", result.count);
+
+    </script>
+</body>
+</html>
